@@ -1,7 +1,7 @@
 {
     "name": "opencontent/oceasyontology-ls",
-    "description": "OpenContent Easy Ontology",
-    "type": "ezpublish-legacy-extension",
+    "description": "OpenContent Easy Ontology Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "authors": [        
         {
             "name": "OpenContent",
@@ -17,6 +17,7 @@
         "semsol/arc2": "~2.2"
     },
     "extra": {
+        "exponential": { "status": "community" },
         "ezpublish-legacy-extension-name": "oceasyontology"
     }
 }
